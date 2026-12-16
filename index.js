@@ -2,14 +2,14 @@
 import express from 'express'
 import { sequelize } from './database.js'
 import {livroRoutes} from './routes/livroRoutes.js'
-
+import {alunoRoutes} from './routes/alunoRoutes.js'
 
 const app = express();
 
 app.use(express.json());
 
 app.use('/livros', livroRoutes)
-
+app.use('/alunos', alunoRoutes)
 
 // INICIAR SERVIDOR
 async function iniciar() {
